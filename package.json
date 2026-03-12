@@ -1,0 +1,19 @@
+{
+  "name": "crawlerkb",
+  "version": "1.0.0",
+  "description": "Cloudflare-based crawler and knowledge base",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "dotenv": "^16.4.1",
+    "fastify": "^4.26.0"
+  }
+}
